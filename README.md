@@ -28,10 +28,30 @@ Lors de votre commit-pull-push final, assurez-vous de ne plus avoir d'erreur de 
 
 **Un projet dont le document ne compile pas à partir de la version présente sur GitHub obtient la note de zéro pour ce travail.** Un document qui compile sur votre ordinateur, mais pas depuis GitHub (fichier oublié dans le commit, push non effectué...), est considéré comme ne compilant pas.
 
-## Utilisation de l’IA
+## Utilisation de l'IA : conseillée, à déclarer
 
-Dans le cadre de votre travail, vous avez le droit d’être aidé par l’intelligence artificielle. Le chatbot SciViews est disponible dans votre RStudio sur Saturn Cloud via l’addin Help. Il répond aux questions concernant le langage R, les statistiques et la science des données.
+> **En résumé**
+>
+> -   Ne pas utiliser l'IA : **c'est OK.**
+> -   Utiliser l'IA : **c'est conseillé.**
+> -   Utiliser l'IA sans le déclarer : **c'est une faute grave.**
 
-Vous restez responsables de tout ce que contiennent vos documents : vérifiez le code et les interprétations proposés par l'IA, et assurez-vous de pouvoir les expliquer.
+Nous vous conseillons d'utiliser l'intelligence artificielle dans ce projet. Bien utilisée, elle vous aide à comprendre une erreur dans votre code R, à revoir une notion statistique ou à vérifier votre raisonnement. Apprendre à travailler avec l'IA de manière critique fait partie des compétences d'un biologiste aujourd'hui.
 
-L'utilisation de l'IA doit être déclarée dans la sous-section **Déclaration sur l'utilisation de l'IA** de la partie Matériel et méthodes de `death_notebook.qmd` : cochez la case qui correspond à votre situation dans le chunk `ai_comment` (remplacez `[]` par `[X]`), puis précisez en dessous l'utilisation que vous avez faite de l'IA et citez le ou les modèles employés.
+Le **chatbot SciViews** est à votre disposition dans RStudio sur Saturn Cloud, via l'addin **Help**. Il répond à vos questions sur le langage R, les statistiques et la science des données.
+
+Quelques bonnes pratiques :
+
+-   Servez-vous de l'IA pour **comprendre**, pas seulement pour obtenir une réponse : demandez-lui d'expliquer le code ou le résultat qu'elle propose.
+-   Vous pouvez utiliser l'IA pour **vous aider à écrire votre code**, mais celui-ci doit respecter la **syntaxe SciViews::R** vue au cours. Adaptez le code proposé s'il utilise une autre syntaxe.
+-   **Vérifiez** toujours le code et les interprétations proposés. **Vous restez responsable** de tout ce que contient votre document et devez pouvoir l'expliquer.
+
+### Déclarer votre utilisation
+
+Déclarer votre usage de l'IA est **normal et attendu** : une utilisation déclarée ne vous pénalise pas. En revanche, une utilisation **non déclarée** est considérée comme une faute grave.
+
+Dans la sous-section **Déclaration sur l'utilisation de l'IA** de la partie Matériel et méthodes du carnet de notes et/ou du rapport :
+
+1.  Cochez la case qui correspond à votre situation dans le chunk `ai_comment` (remplacez `[]` par `[X]`).
+2.  Précisez en dessous l'utilisation que vous avez faite de l'IA.
+3.  Citez le ou les modèles employés.
